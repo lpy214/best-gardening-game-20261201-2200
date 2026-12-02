@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden — a cozy gardening game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #dff3d8;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  #wrap {
+    width: 1280px;
+    margin: 0 auto;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    cursor: pointer;
+  }
+  #help {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 10px 48px 18px;
+    box-sizing: border-box;
+    color: #3b2f23;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  #help b { color: #2f8f8b; }
+  #selftest {
+    white-space: pre;
+    font-family: monospace;
+    font-size: 12px;
+    padding: 8px 48px;
+    color: #3b2f23;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+</div>
+<div id="help">
+  <b>How to play:</b> Click a seed in your pouch, then click a plot to plant it.
+  Press <b>Q</b> for the watering can and click a plot to water it — watered crops
+  grow overnight. Press <b>E</b> to harvest ripe crops, <b>R</b> to pull weeds.
+  Sell your basket to earn coins, buy more seeds, and mind the seasons:
+  every crop has a favorite season (grows double) and a weak one (won't grow).
+  Rain waters every bed for free. Press <b>Space</b> to end the day.
+  Goal: earn 150 coins in a season. Sunpatch Garden runs fully offline.
+</div>
+<pre id="selftest"></pre>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
